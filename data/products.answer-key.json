@@ -1,0 +1,358 @@
+[
+  {
+    "productId": "P-0001",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0005",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0031",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0044",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0048",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0052",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0054",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0057",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0060",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0073",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0078",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0087",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0090",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0091",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0092",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0095",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0097",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0099",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0106",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0108",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0110",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0111",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0117",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0119",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0125",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0127",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0134",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0150",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0152",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0162",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0181",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0185",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0201",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0205",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0222",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0226",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0227",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0231",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0232",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0241",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0250",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0258",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0262",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0265",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0266",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0267",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0270",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0278",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0281",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0287",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0291",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0293",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0295",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0298",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0314",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0320",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0322",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0333",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0335",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0341",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0342",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0358",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0359",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0360",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0363",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0368",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0374",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0384",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0399",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0403",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0408",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0413",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0422",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0425",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0432",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0437",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0440",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0441",
+    "problem": "wrong_sku"
+  },
+  {
+    "productId": "P-0444",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0447",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0448",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0468",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0470",
+    "problem": "vat_mismatch"
+  },
+  {
+    "productId": "P-0471",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0472",
+    "problem": "inactive_in_erp"
+  },
+  {
+    "productId": "P-0485",
+    "problem": "missing_in_erp"
+  },
+  {
+    "productId": "P-0494",
+    "problem": "currency_mismatch"
+  },
+  {
+    "productId": "P-0495",
+    "problem": "price_mismatch"
+  },
+  {
+    "productId": "P-0496",
+    "problem": "currency_mismatch"
+  }
+]
