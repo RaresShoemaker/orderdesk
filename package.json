@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test 'src/**/*.test.ts'",
-    "generate": "node src/scripts/generate/generate.ts",
+    "generate": "node src/scripts/generate/generate.ts && node src/scripts/generate/orders.ts",
     "typecheck": "tsc"
   },
   "repository": {

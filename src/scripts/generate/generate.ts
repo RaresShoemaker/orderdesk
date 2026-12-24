@@ -1,11 +1,7 @@
-import { mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
 import { BRANDS, CATEGORIES, COLOURS } from "../resources/productsParts.ts";
+import { writeData } from "./files.ts";
+import { createRandom, shuffle } from "./random.ts";
 import { makeSku } from "./sku.ts";
-
-const DATA_DIR = process.env.DATA_DIR ?? "data";
-const PRODUCT_FILE = join(DATA_DIR, "products.json");
-const ANSWER_KEY_FILE = join(DATA_DIR, "products.answer-key.json");
 
 const PRODUCT_COUNT = 500;
 const PROBLEM_COUNT = 89;
@@ -40,26 +36,6 @@ export type Product = {
 };
 
 export type AnswerKeyEntry = { productId: string; problem: ProblemType };
-
-/** Seeded random numbers (mulberry32), so every run gives the same data. */
-function createRandom(seed: number): () => number {
-  let state = seed;
-  return () => {
-    state = (state + 0x6d2b79f5) | 0;
-    let t = Math.imul(state ^ (state >>> 15), 1 | state);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-function shuffle<T>(items: T[], random: () => number): T[] {
-  const result = [...items];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [result[i], result[j]] = [result[j]!, result[i]!];
-  }
-  return result;
-}
 
 function buildCatalog(random: () => number): ProductRecord[] {
   const catalog: ProductRecord[] = [];
@@ -159,12 +135,11 @@ export function generateProducts(
 
 if (import.meta.main) {
   const { products, answerKey } = generateProducts();
-  mkdirSync(DATA_DIR, { recursive: true });
-  writeFileSync(PRODUCT_FILE, JSON.stringify(products, null, 2) + "\n");
-  writeFileSync(ANSWER_KEY_FILE, JSON.stringify(answerKey, null, 2) + "\n");
+  const productFile = writeData("products.json", products);
+  const answerKeyFile = writeData("products.answer-key.json", answerKey);
 
-  console.log(`${products.length} products -> ${PRODUCT_FILE}`);
-  console.log(`${answerKey.length} problems -> ${ANSWER_KEY_FILE}`);
+  console.log(`${products.length} products -> ${productFile}`);
+  console.log(`${answerKey.length} problems -> ${answerKeyFile}`);
   for (const type of PROBLEM_TYPES) {
     console.log(`  ${type}: ${answerKey.filter((entry) => entry.problem === type).length}`);
   }

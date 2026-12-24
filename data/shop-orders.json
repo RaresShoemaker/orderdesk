@@ -1,0 +1,4534 @@
+[
+  {
+    "orderId": "O-0001",
+    "createdAt": "2026-12-01T08:07:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-C2103723",
+        "name": "Lumeo Trousers Sand S",
+        "quantity": 2,
+        "unitPriceCents": 7299
+      }
+    ],
+    "totalCents": 14598,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0002",
+    "createdAt": "2026-12-01T09:35:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-A4691549",
+        "name": "Norvik Rug Navy Large",
+        "quantity": 1,
+        "unitPriceCents": 2699
+      },
+      {
+        "sku": "ELE-A8AF6F9B",
+        "name": "Kivra Keyboard Black Pro",
+        "quantity": 2,
+        "unitPriceCents": 21999
+      },
+      {
+        "sku": "HOM-C0DB5C7D",
+        "name": "Norvik Rug Sand Medium",
+        "quantity": 2,
+        "unitPriceCents": 3999
+      }
+    ],
+    "totalCents": 54695,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0003",
+    "createdAt": "2026-12-01T11:55:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-29873DBC",
+        "name": "Norvik Planner Navy Paperback",
+        "quantity": 2,
+        "unitPriceCents": 4799
+      },
+      {
+        "sku": "BOO-51121678",
+        "name": "Lumeo Planner Black Paperback",
+        "quantity": 3,
+        "unitPriceCents": 3199
+      }
+    ],
+    "totalCents": 19195,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0004",
+    "createdAt": "2026-12-01T13:47:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-B33A28E5",
+        "name": "Norvik Hoodie Olive L",
+        "quantity": 3,
+        "unitPriceCents": 9799
+      },
+      {
+        "sku": "BOO-F3BC6A0D",
+        "name": "Norvik Planner Olive Paperback",
+        "quantity": 2,
+        "unitPriceCents": 3499
+      }
+    ],
+    "totalCents": 36395,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0005",
+    "createdAt": "2026-12-01T14:33:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-A5EEC98A",
+        "name": "Lumeo Lamp Black Medium",
+        "quantity": 3,
+        "unitPriceCents": 13899
+      },
+      {
+        "sku": "APP-6E6F856F",
+        "name": "Norvik Trousers Black S",
+        "quantity": 1,
+        "unitPriceCents": 4699
+      },
+      {
+        "sku": "ELE-40106FFA",
+        "name": "Kivra Charger Black Basic",
+        "quantity": 1,
+        "unitPriceCents": 42199
+      }
+    ],
+    "totalCents": 88595,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0006",
+    "createdAt": "2026-12-01T15:35:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-DE5767B0",
+        "name": "Alder & Co Lamp Black Large",
+        "quantity": 2,
+        "unitPriceCents": 18299
+      },
+      {
+        "sku": "SHO-FB521EC9",
+        "name": "Alder & Co Sandals Black 38",
+        "quantity": 3,
+        "unitPriceCents": 12499
+      }
+    ],
+    "totalCents": 74095,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0007",
+    "createdAt": "2026-12-01T17:48:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-E21E058D",
+        "name": "Tessaro Loafers Black 40",
+        "quantity": 1,
+        "unitPriceCents": 10199
+      },
+      {
+        "sku": "APP-CA28D389",
+        "name": "Lumeo Hoodie Sand S",
+        "quantity": 1,
+        "unitPriceCents": 7999
+      }
+    ],
+    "totalCents": 18198,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0008",
+    "createdAt": "2026-12-01T19:54:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-C12AF3D5",
+        "name": "Lumeo Trousers Navy M",
+        "quantity": 1,
+        "unitPriceCents": 2499
+      },
+      {
+        "sku": "ELE-BF0B79BC",
+        "name": "Alder & Co Headphones Olive Plus",
+        "quantity": 1,
+        "unitPriceCents": 46399
+      }
+    ],
+    "totalCents": 48898,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0009",
+    "createdAt": "2026-12-01T21:02:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-CB0E878F",
+        "name": "Brindle Trousers Red XL",
+        "quantity": 1,
+        "unitPriceCents": 11099
+      },
+      {
+        "sku": "APP-9F70EA2A",
+        "name": "Brindle Jacket Sand L",
+        "quantity": 1,
+        "unitPriceCents": 4899
+      },
+      {
+        "sku": "APP-7041091F",
+        "name": "Kivra Jacket Black S",
+        "quantity": 3,
+        "unitPriceCents": 5699
+      }
+    ],
+    "totalCents": 33095,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0010",
+    "createdAt": "2026-12-01T22:40:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-2B3BBAF7",
+        "name": "Lumeo Jacket Sand M",
+        "quantity": 1,
+        "unitPriceCents": 2999
+      }
+    ],
+    "totalCents": 2999,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0011",
+    "createdAt": "2026-12-02T00:15:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-63D87D82",
+        "name": "Lumeo Shirt Red S",
+        "quantity": 2,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "SHO-6B38D93F",
+        "name": "Kivra Sandals Black 38",
+        "quantity": 2,
+        "unitPriceCents": 7099
+      },
+      {
+        "sku": "HOM-70C385C7",
+        "name": "Tessaro Blanket Red Medium",
+        "quantity": 3,
+        "unitPriceCents": 1499
+      }
+    ],
+    "totalCents": 22893,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0012",
+    "createdAt": "2026-12-02T00:34:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-B0C8CA30",
+        "name": "Brindle Boots Sand 44",
+        "quantity": 1,
+        "unitPriceCents": 5399
+      },
+      {
+        "sku": "HOM-5DC20E6E",
+        "name": "Norvik Rug Olive Large",
+        "quantity": 2,
+        "unitPriceCents": 24099
+      }
+    ],
+    "totalCents": 53597,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0013",
+    "createdAt": "2026-12-02T02:26:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-4C7B6D37",
+        "name": "Brindle Charger White Plus",
+        "quantity": 1,
+        "unitPriceCents": 38699
+      },
+      {
+        "sku": "SHO-9FC62240",
+        "name": "Norvik Boots White 38",
+        "quantity": 1,
+        "unitPriceCents": 5799
+      },
+      {
+        "sku": "ELE-1679200F",
+        "name": "Lumeo Headphones Red Basic",
+        "quantity": 3,
+        "unitPriceCents": 54499
+      }
+    ],
+    "totalCents": 207995,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0014",
+    "createdAt": "2026-12-02T03:52:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-9E3EECBC",
+        "name": "Brindle Jacket Navy L",
+        "quantity": 1,
+        "unitPriceCents": 2299
+      }
+    ],
+    "totalCents": 2299,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0015",
+    "createdAt": "2026-12-02T05:43:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-C0F8D7BF",
+        "name": "Lumeo Loafers White 40",
+        "quantity": 2,
+        "unitPriceCents": 9199
+      }
+    ],
+    "totalCents": 18398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0016",
+    "createdAt": "2026-12-02T07:29:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-BE5DEA9F",
+        "name": "Norvik Shirt Red XL",
+        "quantity": 3,
+        "unitPriceCents": 11899
+      },
+      {
+        "sku": "ELE-428A215E",
+        "name": "Brindle Headphones White Basic",
+        "quantity": 2,
+        "unitPriceCents": 4399
+      },
+      {
+        "sku": "APP-0FEB3001",
+        "name": "Tessaro Hoodie Black L",
+        "quantity": 1,
+        "unitPriceCents": 2899
+      }
+    ],
+    "totalCents": 47394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0017",
+    "createdAt": "2026-12-02T08:16:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-C659FEA2",
+        "name": "Norvik Vase Black Large",
+        "quantity": 2,
+        "unitPriceCents": 12099
+      }
+    ],
+    "totalCents": 24198,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0018",
+    "createdAt": "2026-12-02T09:39:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-A73D03B8",
+        "name": "Norvik Atlas Navy Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 3599
+      },
+      {
+        "sku": "SHO-1C5EC7C5",
+        "name": "Tessaro Sandals White 38",
+        "quantity": 1,
+        "unitPriceCents": 15199
+      }
+    ],
+    "totalCents": 18798,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0019",
+    "createdAt": "2026-12-02T11:06:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-2648A4D1",
+        "name": "Kivra Cushion White Large",
+        "quantity": 1,
+        "unitPriceCents": 4499
+      },
+      {
+        "sku": "ELE-85E79579",
+        "name": "Tessaro Speaker Black Pro",
+        "quantity": 1,
+        "unitPriceCents": 17999
+      }
+    ],
+    "totalCents": 22498,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0020",
+    "createdAt": "2026-12-02T13:05:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-1AE2326F",
+        "name": "Brindle Boots Black 42",
+        "quantity": 1,
+        "unitPriceCents": 8699
+      },
+      {
+        "sku": "ELE-51FAFE46",
+        "name": "Brindle Speaker Olive Plus",
+        "quantity": 3,
+        "unitPriceCents": 34699
+      }
+    ],
+    "totalCents": 112796,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0021",
+    "createdAt": "2026-12-02T15:23:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-E21E058D",
+        "name": "Tessaro Loafers Black 40",
+        "quantity": 3,
+        "unitPriceCents": 10199
+      },
+      {
+        "sku": "ELE-7F467FB0",
+        "name": "Alder & Co Webcam White Basic",
+        "quantity": 3,
+        "unitPriceCents": 45899
+      },
+      {
+        "sku": "SHO-310F5E83",
+        "name": "Lumeo Boots White 38",
+        "quantity": 3,
+        "unitPriceCents": 12599
+      }
+    ],
+    "totalCents": 206091,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0022",
+    "createdAt": "2026-12-02T15:58:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-95909141",
+        "name": "Tessaro Cushion Olive Small",
+        "quantity": 3,
+        "unitPriceCents": 7699
+      },
+      {
+        "sku": "APP-0D7BB30D",
+        "name": "Brindle Jacket Olive XL",
+        "quantity": 3,
+        "unitPriceCents": 2499
+      },
+      {
+        "sku": "HOM-8CA8EF23",
+        "name": "Norvik Rug Sand Large",
+        "quantity": 2,
+        "unitPriceCents": 5499
+      }
+    ],
+    "totalCents": 41592,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0023",
+    "createdAt": "2026-12-02T17:51:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-80F90849",
+        "name": "Brindle Jacket Red XL",
+        "quantity": 3,
+        "unitPriceCents": 7399
+      },
+      {
+        "sku": "SHO-587C7613",
+        "name": "Tessaro Boots Red 42",
+        "quantity": 3,
+        "unitPriceCents": 16799
+      },
+      {
+        "sku": "ELE-D2198E40",
+        "name": "Brindle Webcam Sand Pro",
+        "quantity": 3,
+        "unitPriceCents": 52299
+      }
+    ],
+    "totalCents": 229491,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0024",
+    "createdAt": "2026-12-02T19:53:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-B33A28E5",
+        "name": "Norvik Hoodie Olive L",
+        "quantity": 3,
+        "unitPriceCents": 9799
+      },
+      {
+        "sku": "ELE-28D17361",
+        "name": "Norvik Headphones Sand Pro",
+        "quantity": 2,
+        "unitPriceCents": 46699
+      },
+      {
+        "sku": "HOM-90D6FF9E",
+        "name": "Norvik Rug White Large",
+        "quantity": 3,
+        "unitPriceCents": 8199
+      }
+    ],
+    "totalCents": 147392,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0025",
+    "createdAt": "2026-12-02T20:31:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-545A4169",
+        "name": "Alder & Co Jacket Red XL",
+        "quantity": 2,
+        "unitPriceCents": 4599
+      },
+      {
+        "sku": "HOM-45E5B1F1",
+        "name": "Lumeo Rug Navy Large",
+        "quantity": 2,
+        "unitPriceCents": 1199
+      }
+    ],
+    "totalCents": 11596,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0026",
+    "createdAt": "2026-12-02T22:59:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-5BAE90E7",
+        "name": "Tessaro Atlas Black Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 2299
+      },
+      {
+        "sku": "HOM-7E63FDEF",
+        "name": "Norvik Blanket Red Small",
+        "quantity": 2,
+        "unitPriceCents": 21599
+      },
+      {
+        "sku": "APP-32D82618",
+        "name": "Lumeo Jacket Black S",
+        "quantity": 1,
+        "unitPriceCents": 9699
+      }
+    ],
+    "totalCents": 57495,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0027",
+    "createdAt": "2026-12-02T23:59:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-D5CAFCBA",
+        "name": "Lumeo Headphones Sand Basic",
+        "quantity": 1,
+        "unitPriceCents": 2399
+      },
+      {
+        "sku": "BOO-6AEF3D2B",
+        "name": "Brindle Cookbook Red Paperback",
+        "quantity": 2,
+        "unitPriceCents": 3399
+      }
+    ],
+    "totalCents": 9197,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0028",
+    "createdAt": "2026-12-03T01:22:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-90D6FF9E",
+        "name": "Norvik Rug White Large",
+        "quantity": 2,
+        "unitPriceCents": 8199
+      }
+    ],
+    "totalCents": 16398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0029",
+    "createdAt": "2026-12-03T02:59:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-C843321E",
+        "name": "Lumeo Vase Sand Large",
+        "quantity": 2,
+        "unitPriceCents": 2499
+      }
+    ],
+    "totalCents": 4998,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0030",
+    "createdAt": "2026-12-03T04:10:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-7DFCA035",
+        "name": "Lumeo Sandals Navy 38",
+        "quantity": 2,
+        "unitPriceCents": 16899
+      },
+      {
+        "sku": "APP-830432A4",
+        "name": "Tessaro Hoodie White M",
+        "quantity": 2,
+        "unitPriceCents": 5399
+      }
+    ],
+    "totalCents": 44596,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0031",
+    "createdAt": "2026-12-03T05:48:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-4D4286F8",
+        "name": "Brindle Notebook Sand Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 3799
+      }
+    ],
+    "totalCents": 3799,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0032",
+    "createdAt": "2026-12-03T07:31:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-6164D138",
+        "name": "Brindle Boots Black 38",
+        "quantity": 1,
+        "unitPriceCents": 14099
+      },
+      {
+        "sku": "HOM-55C5F849",
+        "name": "Brindle Rug Sand Medium",
+        "quantity": 2,
+        "unitPriceCents": 23999
+      },
+      {
+        "sku": "APP-29ED1EC0",
+        "name": "Kivra Hoodie Black XL",
+        "quantity": 1,
+        "unitPriceCents": 5599
+      }
+    ],
+    "totalCents": 67696,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0033",
+    "createdAt": "2026-12-03T09:05:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-A8AF6F9B",
+        "name": "Kivra Keyboard Black Pro",
+        "quantity": 2,
+        "unitPriceCents": 21999
+      },
+      {
+        "sku": "ELE-28D17361",
+        "name": "Norvik Headphones Sand Pro",
+        "quantity": 2,
+        "unitPriceCents": 46699
+      },
+      {
+        "sku": "SHO-1FBE36E4",
+        "name": "Norvik Boots Black 38",
+        "quantity": 1,
+        "unitPriceCents": 12599
+      }
+    ],
+    "totalCents": 149995,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0034",
+    "createdAt": "2026-12-03T10:18:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-29ED1EC0",
+        "name": "Kivra Hoodie Black XL",
+        "quantity": 1,
+        "unitPriceCents": 5599
+      },
+      {
+        "sku": "SHO-FF03A74A",
+        "name": "Kivra Boots Sand 40",
+        "quantity": 1,
+        "unitPriceCents": 14799
+      },
+      {
+        "sku": "HOM-0E64DF71",
+        "name": "Alder & Co Blanket Olive Small",
+        "quantity": 1,
+        "unitPriceCents": 1699
+      }
+    ],
+    "totalCents": 22097,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0035",
+    "createdAt": "2026-12-03T11:31:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-F80267CD",
+        "name": "Brindle Hoodie Black L",
+        "quantity": 1,
+        "unitPriceCents": 5099
+      },
+      {
+        "sku": "SHO-E21E058D",
+        "name": "Tessaro Loafers Black 40",
+        "quantity": 2,
+        "unitPriceCents": 10199
+      }
+    ],
+    "totalCents": 25497,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0036",
+    "createdAt": "2026-12-03T13:00:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-5C280EDB",
+        "name": "Lumeo Vase Navy Small",
+        "quantity": 2,
+        "unitPriceCents": 18899
+      },
+      {
+        "sku": "HOM-F1648A3B",
+        "name": "Brindle Rug Black Large",
+        "quantity": 1,
+        "unitPriceCents": 12799
+      },
+      {
+        "sku": "HOM-F5E395BA",
+        "name": "Brindle Cushion Sand Large",
+        "quantity": 1,
+        "unitPriceCents": 4399
+      }
+    ],
+    "totalCents": 54996,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0037",
+    "createdAt": "2026-12-03T15:14:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-C7D1162E",
+        "name": "Kivra Keyboard White Plus",
+        "quantity": 2,
+        "unitPriceCents": 38399
+      },
+      {
+        "sku": "BOO-553BA7E1",
+        "name": "Brindle Planner Olive Paperback",
+        "quantity": 3,
+        "unitPriceCents": 4699
+      }
+    ],
+    "totalCents": 90895,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0038",
+    "createdAt": "2026-12-03T15:53:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-C633777F",
+        "name": "Alder & Co Planner White Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 4199
+      },
+      {
+        "sku": "APP-96DC933B",
+        "name": "Alder & Co Shirt Red M",
+        "quantity": 2,
+        "unitPriceCents": 6199
+      },
+      {
+        "sku": "BOO-D4AA8D8E",
+        "name": "Lumeo Atlas Sand Paperback",
+        "quantity": 1,
+        "unitPriceCents": 4399
+      }
+    ],
+    "totalCents": 29394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0039",
+    "createdAt": "2026-12-03T17:44:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-83A70CA7",
+        "name": "Lumeo Boots Sand 44",
+        "quantity": 3,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 20697,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0040",
+    "createdAt": "2026-12-03T18:49:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-C12AF3D5",
+        "name": "Lumeo Trousers Navy M",
+        "quantity": 3,
+        "unitPriceCents": 2499
+      },
+      {
+        "sku": "BOO-6AEF3D2B",
+        "name": "Brindle Cookbook Red Paperback",
+        "quantity": 3,
+        "unitPriceCents": 3399
+      },
+      {
+        "sku": "SHO-5A70C014",
+        "name": "Norvik Sandals Black 44",
+        "quantity": 2,
+        "unitPriceCents": 17899
+      }
+    ],
+    "totalCents": 53492,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0041",
+    "createdAt": "2026-12-03T20:51:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-553BA7E1",
+        "name": "Brindle Planner Olive Paperback",
+        "quantity": 1,
+        "unitPriceCents": 4699
+      },
+      {
+        "sku": "APP-D8EBF72B",
+        "name": "Tessaro Shirt Black L",
+        "quantity": 1,
+        "unitPriceCents": 8599
+      },
+      {
+        "sku": "BOO-C5F5D0CA",
+        "name": "Tessaro Cookbook Sand Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 2999
+      }
+    ],
+    "totalCents": 22295,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0042",
+    "createdAt": "2026-12-03T22:30:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-589F8D80",
+        "name": "Lumeo Sandals White 38",
+        "quantity": 3,
+        "unitPriceCents": 12199
+      },
+      {
+        "sku": "APP-CA28D389",
+        "name": "Lumeo Hoodie Sand S",
+        "quantity": 2,
+        "unitPriceCents": 7999
+      },
+      {
+        "sku": "SHO-F1912A85",
+        "name": "Norvik Sandals Black 38",
+        "quantity": 1,
+        "unitPriceCents": 12299
+      }
+    ],
+    "totalCents": 64894,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0043",
+    "createdAt": "2026-12-03T23:22:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-411978E7",
+        "name": "Brindle Planner Navy Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 1399
+      },
+      {
+        "sku": "ELE-7A768005",
+        "name": "Kivra Charger Sand Basic",
+        "quantity": 1,
+        "unitPriceCents": 35799
+      },
+      {
+        "sku": "HOM-55C5F849",
+        "name": "Brindle Rug Sand Medium",
+        "quantity": 3,
+        "unitPriceCents": 23999
+      }
+    ],
+    "totalCents": 111993,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0044",
+    "createdAt": "2026-12-04T01:17:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-19201C0E",
+        "name": "Norvik Loafers Red 42",
+        "quantity": 2,
+        "unitPriceCents": 16899
+      },
+      {
+        "sku": "APP-C12AF3D5",
+        "name": "Lumeo Trousers Navy M",
+        "quantity": 3,
+        "unitPriceCents": 2499
+      },
+      {
+        "sku": "APP-F961D25F",
+        "name": "Kivra Shirt Black XL",
+        "quantity": 2,
+        "unitPriceCents": 3199
+      }
+    ],
+    "totalCents": 47693,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0045",
+    "createdAt": "2026-12-04T02:56:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-B417ABB4",
+        "name": "Lumeo Charger Black Basic",
+        "quantity": 1,
+        "unitPriceCents": 45299
+      }
+    ],
+    "totalCents": 45299,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0046",
+    "createdAt": "2026-12-04T04:20:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-8D994D2C",
+        "name": "Norvik Headphones Olive Basic",
+        "quantity": 3,
+        "unitPriceCents": 47799
+      },
+      {
+        "sku": "SHO-19201C0E",
+        "name": "Norvik Loafers Red 42",
+        "quantity": 1,
+        "unitPriceCents": 16899
+      }
+    ],
+    "totalCents": 160296,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0047",
+    "createdAt": "2026-12-04T05:18:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-D54DED47",
+        "name": "Brindle Shirt Olive S",
+        "quantity": 2,
+        "unitPriceCents": 9299
+      },
+      {
+        "sku": "HOM-8F726878",
+        "name": "Kivra Vase Olive Small",
+        "quantity": 3,
+        "unitPriceCents": 23299
+      },
+      {
+        "sku": "BOO-F3BC6A0D",
+        "name": "Norvik Planner Olive Paperback",
+        "quantity": 3,
+        "unitPriceCents": 3499
+      }
+    ],
+    "totalCents": 98992,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0048",
+    "createdAt": "2026-12-04T07:53:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-322237E6",
+        "name": "Alder & Co Planner Black Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 2999
+      },
+      {
+        "sku": "SHO-58079A56",
+        "name": "Tessaro Sandals Black 42",
+        "quantity": 3,
+        "unitPriceCents": 7899
+      }
+    ],
+    "totalCents": 26696,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0049",
+    "createdAt": "2026-12-04T08:56:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-3663DE1A",
+        "name": "Brindle Charger Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 30699
+      }
+    ],
+    "totalCents": 61398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0050",
+    "createdAt": "2026-12-04T10:43:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "SHO-A03F60AD",
+        "name": "Lumeo Loafers Olive 42",
+        "quantity": 3,
+        "unitPriceCents": 17599
+      }
+    ],
+    "totalCents": 52797,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0051",
+    "createdAt": "2026-12-04T12:01:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-A43A860F",
+        "name": "Tessaro Speaker Sand Plus",
+        "quantity": 3,
+        "unitPriceCents": 25299
+      }
+    ],
+    "totalCents": 75897,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0052",
+    "createdAt": "2026-12-04T13:57:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-0A00163A",
+        "name": "Lumeo Charger Sand Pro",
+        "quantity": 1,
+        "unitPriceCents": 33699
+      },
+      {
+        "sku": "APP-11C61F84",
+        "name": "Tessaro Hoodie Navy M",
+        "quantity": 2,
+        "unitPriceCents": 3599
+      }
+    ],
+    "totalCents": 40897,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0053",
+    "createdAt": "2026-12-04T14:58:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-45E5B1F1",
+        "name": "Lumeo Rug Navy Large",
+        "quantity": 1,
+        "unitPriceCents": 1199
+      },
+      {
+        "sku": "APP-743CF414",
+        "name": "Brindle Hoodie Red XL",
+        "quantity": 2,
+        "unitPriceCents": 7299
+      },
+      {
+        "sku": "APP-63D87D82",
+        "name": "Lumeo Shirt Red S",
+        "quantity": 3,
+        "unitPriceCents": 2099
+      }
+    ],
+    "totalCents": 22094,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0054",
+    "createdAt": "2026-12-04T16:24:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-916D50E5",
+        "name": "Alder & Co Boots Red 38",
+        "quantity": 1,
+        "unitPriceCents": 9499
+      },
+      {
+        "sku": "HOM-CCA4162B",
+        "name": "Tessaro Cushion Navy Small",
+        "quantity": 1,
+        "unitPriceCents": 13499
+      }
+    ],
+    "totalCents": 22998,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0055",
+    "createdAt": "2026-12-04T17:34:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-C498489A",
+        "name": "Lumeo Speaker Navy Pro",
+        "quantity": 2,
+        "unitPriceCents": 18999
+      },
+      {
+        "sku": "SHO-99129E01",
+        "name": "Norvik Sneakers Black 42",
+        "quantity": 2,
+        "unitPriceCents": 15499
+      }
+    ],
+    "totalCents": 68996,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0056",
+    "createdAt": "2026-12-04T19:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-A306D031",
+        "name": "Kivra Hoodie Sand M",
+        "quantity": 1,
+        "unitPriceCents": 9599
+      }
+    ],
+    "totalCents": 9599,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0057",
+    "createdAt": "2026-12-04T20:54:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-40106FFA",
+        "name": "Kivra Charger Black Basic",
+        "quantity": 1,
+        "unitPriceCents": 42199
+      },
+      {
+        "sku": "SHO-1EF6B287",
+        "name": "Brindle Sneakers Red 42",
+        "quantity": 3,
+        "unitPriceCents": 8799
+      },
+      {
+        "sku": "APP-4C004D1B",
+        "name": "Tessaro Jacket Black M",
+        "quantity": 2,
+        "unitPriceCents": 7799
+      }
+    ],
+    "totalCents": 84194,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0058",
+    "createdAt": "2026-12-04T22:59:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-3735F8EC",
+        "name": "Kivra Sandals Olive 42",
+        "quantity": 1,
+        "unitPriceCents": 17699
+      },
+      {
+        "sku": "ELE-4DBB0282",
+        "name": "Kivra Charger Red Pro",
+        "quantity": 3,
+        "unitPriceCents": 40099
+      },
+      {
+        "sku": "APP-CA28D389",
+        "name": "Lumeo Hoodie Sand S",
+        "quantity": 1,
+        "unitPriceCents": 7999
+      }
+    ],
+    "totalCents": 145995,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0059",
+    "createdAt": "2026-12-05T00:18:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-C2103723",
+        "name": "Lumeo Trousers Sand S",
+        "quantity": 2,
+        "unitPriceCents": 7299
+      },
+      {
+        "sku": "APP-68DB432B",
+        "name": "Kivra Shirt Navy L",
+        "quantity": 3,
+        "unitPriceCents": 9599
+      },
+      {
+        "sku": "SHO-5A70C014",
+        "name": "Norvik Sandals Black 44",
+        "quantity": 1,
+        "unitPriceCents": 17899
+      }
+    ],
+    "totalCents": 61294,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0060",
+    "createdAt": "2026-12-05T01:09:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-EEA768D0",
+        "name": "Kivra Headphones Red Plus",
+        "quantity": 3,
+        "unitPriceCents": 41099
+      },
+      {
+        "sku": "BOO-0CE55C00",
+        "name": "Alder & Co Cookbook Navy Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 4399
+      },
+      {
+        "sku": "APP-C20696D0",
+        "name": "Kivra Jacket Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 6999
+      }
+    ],
+    "totalCents": 139094,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0061",
+    "createdAt": "2026-12-05T02:24:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-64599059",
+        "name": "Kivra Speaker Red Pro",
+        "quantity": 3,
+        "unitPriceCents": 51499
+      },
+      {
+        "sku": "ELE-15E088DE",
+        "name": "Brindle Webcam Red Basic",
+        "quantity": 3,
+        "unitPriceCents": 2299
+      },
+      {
+        "sku": "APP-4707E975",
+        "name": "Kivra Shirt Sand S",
+        "quantity": 2,
+        "unitPriceCents": 10899
+      }
+    ],
+    "totalCents": 183192,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0062",
+    "createdAt": "2026-12-05T03:57:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-0E145D86",
+        "name": "Tessaro Headphones Olive Basic",
+        "quantity": 3,
+        "unitPriceCents": 18999
+      },
+      {
+        "sku": "ELE-338E5309",
+        "name": "Norvik Headphones White Pro",
+        "quantity": 1,
+        "unitPriceCents": 46199
+      }
+    ],
+    "totalCents": 103196,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0063",
+    "createdAt": "2026-12-05T05:22:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-ADB5F4D6",
+        "name": "Norvik Loafers Sand 42",
+        "quantity": 3,
+        "unitPriceCents": 16299
+      },
+      {
+        "sku": "BOO-A0C82148",
+        "name": "Tessaro Notebook Sand Paperback",
+        "quantity": 1,
+        "unitPriceCents": 4099
+      },
+      {
+        "sku": "SHO-7DFCA035",
+        "name": "Lumeo Sandals Navy 38",
+        "quantity": 2,
+        "unitPriceCents": 16899
+      }
+    ],
+    "totalCents": 86794,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0064",
+    "createdAt": "2026-12-05T06:48:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-46F848E3",
+        "name": "Norvik Trousers White S",
+        "quantity": 3,
+        "unitPriceCents": 7399
+      },
+      {
+        "sku": "HOM-6A6B4E9B",
+        "name": "Kivra Lamp Black Small",
+        "quantity": 1,
+        "unitPriceCents": 24999
+      }
+    ],
+    "totalCents": 47196,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0065",
+    "createdAt": "2026-12-05T08:51:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-86744421",
+        "name": "Alder & Co Webcam Navy Pro",
+        "quantity": 3,
+        "unitPriceCents": 27199
+      },
+      {
+        "sku": "APP-9F70EA2A",
+        "name": "Brindle Jacket Sand L",
+        "quantity": 2,
+        "unitPriceCents": 4899
+      },
+      {
+        "sku": "SHO-8435D548",
+        "name": "Norvik Loafers Sand 38",
+        "quantity": 2,
+        "unitPriceCents": 11999
+      }
+    ],
+    "totalCents": 115393,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0066",
+    "createdAt": "2026-12-05T09:32:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-2E6E90A5",
+        "name": "Norvik T-Shirt Sand XL",
+        "quantity": 3,
+        "unitPriceCents": 8399
+      },
+      {
+        "sku": "APP-2A11D302",
+        "name": "Tessaro T-Shirt Black S",
+        "quantity": 1,
+        "unitPriceCents": 6499
+      }
+    ],
+    "totalCents": 31696,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0067",
+    "createdAt": "2026-12-05T12:29:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "BOO-01D1C804",
+        "name": "Norvik Atlas Black Paperback",
+        "quantity": 1,
+        "unitPriceCents": 4599
+      }
+    ],
+    "totalCents": 4599,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0068",
+    "createdAt": "2026-12-05T13:13:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-C72898CE",
+        "name": "Brindle Vase Black Small",
+        "quantity": 1,
+        "unitPriceCents": 23599
+      },
+      {
+        "sku": "SHO-703BB427",
+        "name": "Tessaro Sandals Navy 44",
+        "quantity": 2,
+        "unitPriceCents": 17999
+      },
+      {
+        "sku": "BOO-49A64D6E",
+        "name": "Kivra Notebook Black Paperback",
+        "quantity": 1,
+        "unitPriceCents": 3999
+      }
+    ],
+    "totalCents": 63596,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0069",
+    "createdAt": "2026-12-05T14:40:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-545A4169",
+        "name": "Alder & Co Jacket Red XL",
+        "quantity": 1,
+        "unitPriceCents": 4599
+      }
+    ],
+    "totalCents": 4599,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0070",
+    "createdAt": "2026-12-05T15:55:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-F81DE868",
+        "name": "Alder & Co Sneakers Black 38",
+        "quantity": 1,
+        "unitPriceCents": 4599
+      },
+      {
+        "sku": "APP-A306D031",
+        "name": "Kivra Hoodie Sand M",
+        "quantity": 1,
+        "unitPriceCents": 9599
+      }
+    ],
+    "totalCents": 14198,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0071",
+    "createdAt": "2026-12-05T17:56:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-0CE55C00",
+        "name": "Alder & Co Cookbook Navy Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 4399
+      },
+      {
+        "sku": "HOM-70C385C7",
+        "name": "Tessaro Blanket Red Medium",
+        "quantity": 3,
+        "unitPriceCents": 1499
+      }
+    ],
+    "totalCents": 8896,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0072",
+    "createdAt": "2026-12-05T18:30:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-E3A3DA62",
+        "name": "Lumeo Jacket Black XL",
+        "quantity": 3,
+        "unitPriceCents": 9499
+      }
+    ],
+    "totalCents": 28497,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0073",
+    "createdAt": "2026-12-05T21:24:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-9FC62240",
+        "name": "Norvik Boots White 38",
+        "quantity": 3,
+        "unitPriceCents": 5799
+      },
+      {
+        "sku": "APP-B854D9B9",
+        "name": "Alder & Co Jacket White L",
+        "quantity": 3,
+        "unitPriceCents": 10799
+      }
+    ],
+    "totalCents": 49794,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0074",
+    "createdAt": "2026-12-05T21:46:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-7B2ED3E2",
+        "name": "Brindle Atlas White Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 899
+      },
+      {
+        "sku": "SHO-BD2E1AD2",
+        "name": "Lumeo Loafers Sand 44",
+        "quantity": 2,
+        "unitPriceCents": 5099
+      }
+    ],
+    "totalCents": 11996,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0075",
+    "createdAt": "2026-12-06T00:13:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-40106FFA",
+        "name": "Kivra Charger Black Basic",
+        "quantity": 1,
+        "unitPriceCents": 42199
+      }
+    ],
+    "totalCents": 42199,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0076",
+    "createdAt": "2026-12-06T01:44:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-86F049E8",
+        "name": "Norvik Jacket Sand S",
+        "quantity": 3,
+        "unitPriceCents": 3099
+      }
+    ],
+    "totalCents": 9297,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0077",
+    "createdAt": "2026-12-06T02:09:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-557C1B0F",
+        "name": "Tessaro Planner Olive Paperback",
+        "quantity": 3,
+        "unitPriceCents": 4899
+      },
+      {
+        "sku": "HOM-0DAF3B81",
+        "name": "Norvik Lamp White Medium",
+        "quantity": 3,
+        "unitPriceCents": 899
+      }
+    ],
+    "totalCents": 17394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0078",
+    "createdAt": "2026-12-06T03:39:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-516FC299",
+        "name": "Norvik Webcam Olive Pro",
+        "quantity": 3,
+        "unitPriceCents": 30599
+      },
+      {
+        "sku": "HOM-39B90579",
+        "name": "Norvik Vase Navy Medium",
+        "quantity": 3,
+        "unitPriceCents": 14599
+      },
+      {
+        "sku": "HOM-98751F7F",
+        "name": "Norvik Blanket Navy Medium",
+        "quantity": 2,
+        "unitPriceCents": 19099
+      }
+    ],
+    "totalCents": 173792,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0079",
+    "createdAt": "2026-12-06T05:43:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-F4D705A1",
+        "name": "Brindle Hoodie Sand XL",
+        "quantity": 3,
+        "unitPriceCents": 4699
+      }
+    ],
+    "totalCents": 14097,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0080",
+    "createdAt": "2026-12-06T07:28:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-A52B4299",
+        "name": "Lumeo Hoodie White L",
+        "quantity": 2,
+        "unitPriceCents": 7899
+      },
+      {
+        "sku": "ELE-1679200F",
+        "name": "Lumeo Headphones Red Basic",
+        "quantity": 3,
+        "unitPriceCents": 54499
+      }
+    ],
+    "totalCents": 179295,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0081",
+    "createdAt": "2026-12-06T08:26:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "SHO-83A70CA7",
+        "name": "Lumeo Boots Sand 44",
+        "quantity": 1,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 6899,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0082",
+    "createdAt": "2026-12-06T09:36:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "BOO-1FF26C11",
+        "name": "Lumeo Cookbook Olive Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 699
+      }
+    ],
+    "totalCents": 699,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0083",
+    "createdAt": "2026-12-06T12:00:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-3663DE1A",
+        "name": "Brindle Charger Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 30699
+      },
+      {
+        "sku": "SHO-33BDC590",
+        "name": "Tessaro Sandals Sand 44",
+        "quantity": 2,
+        "unitPriceCents": 10999
+      }
+    ],
+    "totalCents": 83396,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0084",
+    "createdAt": "2026-12-06T13:41:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-CCA4162B",
+        "name": "Tessaro Cushion Navy Small",
+        "quantity": 2,
+        "unitPriceCents": 13499
+      },
+      {
+        "sku": "SHO-7DFCA035",
+        "name": "Lumeo Sandals Navy 38",
+        "quantity": 3,
+        "unitPriceCents": 16899
+      },
+      {
+        "sku": "HOM-C72314E9",
+        "name": "Brindle Vase Navy Large",
+        "quantity": 3,
+        "unitPriceCents": 5699
+      }
+    ],
+    "totalCents": 94792,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0085",
+    "createdAt": "2026-12-06T15:01:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-5A947E7D",
+        "name": "Norvik Jacket Olive S",
+        "quantity": 2,
+        "unitPriceCents": 8099
+      },
+      {
+        "sku": "ELE-516FC299",
+        "name": "Norvik Webcam Olive Pro",
+        "quantity": 1,
+        "unitPriceCents": 30599
+      },
+      {
+        "sku": "ELE-A2098256",
+        "name": "Lumeo Speaker Olive Pro",
+        "quantity": 3,
+        "unitPriceCents": 57399
+      }
+    ],
+    "totalCents": 218994,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0086",
+    "createdAt": "2026-12-06T16:16:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-90018598",
+        "name": "Tessaro Rug Red Large",
+        "quantity": 1,
+        "unitPriceCents": 10699
+      },
+      {
+        "sku": "SHO-1EF6B287",
+        "name": "Brindle Sneakers Red 42",
+        "quantity": 3,
+        "unitPriceCents": 8799
+      },
+      {
+        "sku": "HOM-2648A4D1",
+        "name": "Kivra Cushion White Large",
+        "quantity": 2,
+        "unitPriceCents": 4499
+      }
+    ],
+    "totalCents": 46094,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0087",
+    "createdAt": "2026-12-06T17:24:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-F1C9625F",
+        "name": "Alder & Co Jacket Olive M",
+        "quantity": 3,
+        "unitPriceCents": 11799
+      }
+    ],
+    "totalCents": 35397,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0088",
+    "createdAt": "2026-12-06T19:00:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-2A13A937",
+        "name": "Norvik Cushion White Small",
+        "quantity": 2,
+        "unitPriceCents": 20799
+      },
+      {
+        "sku": "APP-FDA08583",
+        "name": "Alder & Co T-Shirt White L",
+        "quantity": 2,
+        "unitPriceCents": 5199
+      },
+      {
+        "sku": "APP-B854D9B9",
+        "name": "Alder & Co Jacket White L",
+        "quantity": 3,
+        "unitPriceCents": 10799
+      }
+    ],
+    "totalCents": 84393,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0089",
+    "createdAt": "2026-12-06T21:27:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-FFC9004D",
+        "name": "Lumeo Cushion Olive Small",
+        "quantity": 1,
+        "unitPriceCents": 13499
+      },
+      {
+        "sku": "APP-D8EBF72B",
+        "name": "Tessaro Shirt Black L",
+        "quantity": 3,
+        "unitPriceCents": 8599
+      }
+    ],
+    "totalCents": 39296,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0090",
+    "createdAt": "2026-12-06T21:51:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-753F4E87",
+        "name": "Tessaro Speaker Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 39999
+      }
+    ],
+    "totalCents": 79998,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0091",
+    "createdAt": "2026-12-06T23:40:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-F3BC6A0D",
+        "name": "Norvik Planner Olive Paperback",
+        "quantity": 2,
+        "unitPriceCents": 3499
+      },
+      {
+        "sku": "HOM-90018598",
+        "name": "Tessaro Rug Red Large",
+        "quantity": 3,
+        "unitPriceCents": 10699
+      },
+      {
+        "sku": "HOM-5DC20E6E",
+        "name": "Norvik Rug Olive Large",
+        "quantity": 1,
+        "unitPriceCents": 24099
+      }
+    ],
+    "totalCents": 63194,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0092",
+    "createdAt": "2026-12-07T01:59:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-F1C9625F",
+        "name": "Alder & Co Jacket Olive M",
+        "quantity": 1,
+        "unitPriceCents": 11799
+      }
+    ],
+    "totalCents": 11799,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0093",
+    "createdAt": "2026-12-07T02:48:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-945282FF",
+        "name": "Brindle Cushion Red Small",
+        "quantity": 3,
+        "unitPriceCents": 5399
+      },
+      {
+        "sku": "BOO-DAE03431",
+        "name": "Norvik Planner Red Paperback",
+        "quantity": 3,
+        "unitPriceCents": 2399
+      },
+      {
+        "sku": "SHO-6812A944",
+        "name": "Brindle Boots Olive 40",
+        "quantity": 3,
+        "unitPriceCents": 12099
+      }
+    ],
+    "totalCents": 59691,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0094",
+    "createdAt": "2026-12-07T04:25:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-8D994D2C",
+        "name": "Norvik Headphones Olive Basic",
+        "quantity": 2,
+        "unitPriceCents": 47799
+      },
+      {
+        "sku": "ELE-CECC0076",
+        "name": "Tessaro Speaker Olive Plus",
+        "quantity": 1,
+        "unitPriceCents": 10399
+      }
+    ],
+    "totalCents": 105997,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0095",
+    "createdAt": "2026-12-07T05:02:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-E44F2016",
+        "name": "Alder & Co Rug Black Small",
+        "quantity": 3,
+        "unitPriceCents": 7199
+      }
+    ],
+    "totalCents": 21597,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0096",
+    "createdAt": "2026-12-07T07:49:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-0CD908AE",
+        "name": "Kivra Blanket Navy Large",
+        "quantity": 1,
+        "unitPriceCents": 4099
+      }
+    ],
+    "totalCents": 4099,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0097",
+    "createdAt": "2026-12-07T08:15:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-CB357F35",
+        "name": "Tessaro Boots Black 42",
+        "quantity": 3,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 20697,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0098",
+    "createdAt": "2026-12-07T10:54:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-9EDF7374",
+        "name": "Tessaro Jacket Olive S",
+        "quantity": 3,
+        "unitPriceCents": 2799
+      },
+      {
+        "sku": "APP-1C0F5092",
+        "name": "Brindle T-Shirt Red M",
+        "quantity": 3,
+        "unitPriceCents": 1999
+      },
+      {
+        "sku": "APP-D3B4A578",
+        "name": "Lumeo Hoodie Olive M",
+        "quantity": 3,
+        "unitPriceCents": 8299
+      }
+    ],
+    "totalCents": 39291,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0099",
+    "createdAt": "2026-12-07T11:20:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-D3B4A578",
+        "name": "Lumeo Hoodie Olive M",
+        "quantity": 1,
+        "unitPriceCents": 8299
+      },
+      {
+        "sku": "BOO-DAE03431",
+        "name": "Norvik Planner Red Paperback",
+        "quantity": 2,
+        "unitPriceCents": 2399
+      }
+    ],
+    "totalCents": 13097,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0100",
+    "createdAt": "2026-12-07T12:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-6E6F856F",
+        "name": "Norvik Trousers Black S",
+        "quantity": 3,
+        "unitPriceCents": 4699
+      },
+      {
+        "sku": "HOM-06CFA136",
+        "name": "Alder & Co Vase Sand Large",
+        "quantity": 2,
+        "unitPriceCents": 22999
+      },
+      {
+        "sku": "HOM-FFC9004D",
+        "name": "Lumeo Cushion Olive Small",
+        "quantity": 1,
+        "unitPriceCents": 13499
+      }
+    ],
+    "totalCents": 73594,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0101",
+    "createdAt": "2026-12-07T15:19:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-5CE11424",
+        "name": "Lumeo Shirt Red XL",
+        "quantity": 3,
+        "unitPriceCents": 9599
+      },
+      {
+        "sku": "BOO-01D1C804",
+        "name": "Norvik Atlas Black Paperback",
+        "quantity": 3,
+        "unitPriceCents": 4599
+      }
+    ],
+    "totalCents": 42594,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0102",
+    "createdAt": "2026-12-07T15:54:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-BAFA55D0",
+        "name": "Kivra Cushion Black Large",
+        "quantity": 2,
+        "unitPriceCents": 18399
+      },
+      {
+        "sku": "HOM-410B387A",
+        "name": "Norvik Vase Navy Small",
+        "quantity": 2,
+        "unitPriceCents": 24199
+      }
+    ],
+    "totalCents": 85196,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0103",
+    "createdAt": "2026-12-07T17:27:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-BB7CD589",
+        "name": "Lumeo Keyboard White Basic",
+        "quantity": 3,
+        "unitPriceCents": 38299
+      },
+      {
+        "sku": "SHO-99129E01",
+        "name": "Norvik Sneakers Black 42",
+        "quantity": 1,
+        "unitPriceCents": 15499
+      }
+    ],
+    "totalCents": 130396,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0104",
+    "createdAt": "2026-12-07T19:11:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-CF64BE1B",
+        "name": "Lumeo T-Shirt Navy M",
+        "quantity": 3,
+        "unitPriceCents": 6499
+      },
+      {
+        "sku": "ELE-15E088DE",
+        "name": "Brindle Webcam Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 2299
+      },
+      {
+        "sku": "BOO-A73D03B8",
+        "name": "Norvik Atlas Navy Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 3599
+      }
+    ],
+    "totalCents": 31293,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0105",
+    "createdAt": "2026-12-07T20:45:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-5130E0F1",
+        "name": "Alder & Co Sandals Olive 38",
+        "quantity": 3,
+        "unitPriceCents": 6799
+      }
+    ],
+    "totalCents": 20397,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0106",
+    "createdAt": "2026-12-07T21:52:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-F4B5BF5E",
+        "name": "Lumeo Lamp Navy Medium",
+        "quantity": 2,
+        "unitPriceCents": 15999
+      },
+      {
+        "sku": "HOM-2240BD58",
+        "name": "Kivra Rug Olive Large",
+        "quantity": 2,
+        "unitPriceCents": 9099
+      },
+      {
+        "sku": "APP-D54DED47",
+        "name": "Brindle Shirt Olive S",
+        "quantity": 1,
+        "unitPriceCents": 9299
+      }
+    ],
+    "totalCents": 59495,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0107",
+    "createdAt": "2026-12-08T00:25:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-D23AFE9E",
+        "name": "Tessaro Shirt Black XL",
+        "quantity": 2,
+        "unitPriceCents": 1699
+      }
+    ],
+    "totalCents": 3398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0108",
+    "createdAt": "2026-12-08T01:27:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-E79606E0",
+        "name": "Kivra Hoodie Black M",
+        "quantity": 3,
+        "unitPriceCents": 9099
+      },
+      {
+        "sku": "HOM-0DAF3B81",
+        "name": "Norvik Lamp White Medium",
+        "quantity": 3,
+        "unitPriceCents": 899
+      },
+      {
+        "sku": "ELE-7A768005",
+        "name": "Kivra Charger Sand Basic",
+        "quantity": 2,
+        "unitPriceCents": 35799
+      }
+    ],
+    "totalCents": 101592,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0109",
+    "createdAt": "2026-12-08T02:57:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "BOO-7B2ED3E2",
+        "name": "Brindle Atlas White Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 899
+      },
+      {
+        "sku": "HOM-70C385C7",
+        "name": "Tessaro Blanket Red Medium",
+        "quantity": 3,
+        "unitPriceCents": 1499
+      },
+      {
+        "sku": "SHO-F52ABAA3",
+        "name": "Brindle Boots Black 40",
+        "quantity": 2,
+        "unitPriceCents": 16599
+      }
+    ],
+    "totalCents": 39493,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0110",
+    "createdAt": "2026-12-08T04:43:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-584F9038",
+        "name": "Alder & Co Hoodie Red XL",
+        "quantity": 1,
+        "unitPriceCents": 3899
+      },
+      {
+        "sku": "HOM-F4B5BF5E",
+        "name": "Lumeo Lamp Navy Medium",
+        "quantity": 1,
+        "unitPriceCents": 15999
+      }
+    ],
+    "totalCents": 19898,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0111",
+    "createdAt": "2026-12-08T05:03:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-F1B439EE",
+        "name": "Brindle Charger White Pro",
+        "quantity": 2,
+        "unitPriceCents": 26399
+      },
+      {
+        "sku": "SHO-F14FA3FF",
+        "name": "Tessaro Sneakers White 40",
+        "quantity": 2,
+        "unitPriceCents": 17999
+      }
+    ],
+    "totalCents": 88796,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0112",
+    "createdAt": "2026-12-08T07:43:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-A4691549",
+        "name": "Norvik Rug Navy Large",
+        "quantity": 2,
+        "unitPriceCents": 2699
+      },
+      {
+        "sku": "APP-D243DFD1",
+        "name": "Alder & Co Jacket White M",
+        "quantity": 3,
+        "unitPriceCents": 3899
+      }
+    ],
+    "totalCents": 17095,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0113",
+    "createdAt": "2026-12-08T08:16:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-D2198E40",
+        "name": "Brindle Webcam Sand Pro",
+        "quantity": 3,
+        "unitPriceCents": 52299
+      }
+    ],
+    "totalCents": 156897,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0114",
+    "createdAt": "2026-12-08T09:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-B3394590",
+        "name": "Tessaro Shirt Red M",
+        "quantity": 1,
+        "unitPriceCents": 11599
+      },
+      {
+        "sku": "SHO-237B816E",
+        "name": "Alder & Co Loafers White 42",
+        "quantity": 2,
+        "unitPriceCents": 13399
+      },
+      {
+        "sku": "APP-F4B72178",
+        "name": "Kivra Jacket Navy XL",
+        "quantity": 1,
+        "unitPriceCents": 6799
+      }
+    ],
+    "totalCents": 45196,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0115",
+    "createdAt": "2026-12-08T11:42:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-ED7CF7BE",
+        "name": "Norvik Shirt Sand M",
+        "quantity": 1,
+        "unitPriceCents": 2799
+      }
+    ],
+    "totalCents": 2799,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0116",
+    "createdAt": "2026-12-08T12:35:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-587C7613",
+        "name": "Tessaro Boots Red 42",
+        "quantity": 3,
+        "unitPriceCents": 16799
+      },
+      {
+        "sku": "APP-BA7DE6A9",
+        "name": "Lumeo T-Shirt Red S",
+        "quantity": 2,
+        "unitPriceCents": 4999
+      }
+    ],
+    "totalCents": 60395,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0117",
+    "createdAt": "2026-12-08T15:18:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-4C004D1B",
+        "name": "Tessaro Jacket Black M",
+        "quantity": 2,
+        "unitPriceCents": 7799
+      },
+      {
+        "sku": "HOM-C20B782B",
+        "name": "Alder & Co Blanket Sand Small",
+        "quantity": 3,
+        "unitPriceCents": 3999
+      }
+    ],
+    "totalCents": 27595,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0118",
+    "createdAt": "2026-12-08T15:39:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-D62AC197",
+        "name": "Kivra Rug Navy Medium",
+        "quantity": 2,
+        "unitPriceCents": 11299
+      },
+      {
+        "sku": "HOM-8CA8EF23",
+        "name": "Norvik Rug Sand Large",
+        "quantity": 3,
+        "unitPriceCents": 5499
+      }
+    ],
+    "totalCents": 39095,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0119",
+    "createdAt": "2026-12-08T17:55:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-A4691549",
+        "name": "Norvik Rug Navy Large",
+        "quantity": 2,
+        "unitPriceCents": 2699
+      },
+      {
+        "sku": "SHO-587C7613",
+        "name": "Tessaro Boots Red 42",
+        "quantity": 2,
+        "unitPriceCents": 16799
+      }
+    ],
+    "totalCents": 38996,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0120",
+    "createdAt": "2026-12-08T19:33:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-EE6AB6DD",
+        "name": "Alder & Co Shirt Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 4499
+      },
+      {
+        "sku": "SHO-F977ABD0",
+        "name": "Lumeo Loafers Navy 38",
+        "quantity": 3,
+        "unitPriceCents": 5599
+      }
+    ],
+    "totalCents": 21296,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0121",
+    "createdAt": "2026-12-08T20:56:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "ELE-AE2FBE21",
+        "name": "Lumeo Keyboard Black Plus",
+        "quantity": 1,
+        "unitPriceCents": 5999
+      },
+      {
+        "sku": "SHO-8652F0E6",
+        "name": "Norvik Sandals Sand 42",
+        "quantity": 3,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 26696,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0122",
+    "createdAt": "2026-12-08T22:41:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-C0DB5C7D",
+        "name": "Norvik Rug Sand Medium",
+        "quantity": 1,
+        "unitPriceCents": 3999
+      },
+      {
+        "sku": "APP-545A4169",
+        "name": "Alder & Co Jacket Red XL",
+        "quantity": 2,
+        "unitPriceCents": 4599
+      },
+      {
+        "sku": "APP-BD2B281B",
+        "name": "Kivra Shirt Red XL",
+        "quantity": 1,
+        "unitPriceCents": 11499
+      }
+    ],
+    "totalCents": 24696,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0123",
+    "createdAt": "2026-12-08T23:42:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-0FEB3001",
+        "name": "Tessaro Hoodie Black L",
+        "quantity": 3,
+        "unitPriceCents": 2899
+      }
+    ],
+    "totalCents": 8697,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0124",
+    "createdAt": "2026-12-09T01:47:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-0E64DF71",
+        "name": "Alder & Co Blanket Olive Small",
+        "quantity": 1,
+        "unitPriceCents": 1699
+      }
+    ],
+    "totalCents": 1699,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0125",
+    "createdAt": "2026-12-09T03:02:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-FE71B387",
+        "name": "Lumeo Cushion White Small",
+        "quantity": 1,
+        "unitPriceCents": 9199
+      },
+      {
+        "sku": "APP-5B57432C",
+        "name": "Alder & Co Trousers White XL",
+        "quantity": 3,
+        "unitPriceCents": 2899
+      }
+    ],
+    "totalCents": 17896,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0126",
+    "createdAt": "2026-12-09T04:53:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-F3BCF879",
+        "name": "Tessaro Keyboard Sand Plus",
+        "quantity": 2,
+        "unitPriceCents": 22599
+      },
+      {
+        "sku": "ELE-99DC386D",
+        "name": "Brindle Keyboard Sand Basic",
+        "quantity": 2,
+        "unitPriceCents": 26799
+      }
+    ],
+    "totalCents": 98796,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0127",
+    "createdAt": "2026-12-09T06:22:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "ELE-F7F0FD8A",
+        "name": "Tessaro Charger Navy Pro",
+        "quantity": 2,
+        "unitPriceCents": 38499
+      },
+      {
+        "sku": "HOM-39B90579",
+        "name": "Norvik Vase Navy Medium",
+        "quantity": 3,
+        "unitPriceCents": 14599
+      },
+      {
+        "sku": "SHO-2B2CF01A",
+        "name": "Norvik Sneakers Sand 38",
+        "quantity": 2,
+        "unitPriceCents": 8899
+      }
+    ],
+    "totalCents": 138593,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0128",
+    "createdAt": "2026-12-09T07:33:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-5DD839AE",
+        "name": "Lumeo Planner Olive Paperback",
+        "quantity": 3,
+        "unitPriceCents": 3399
+      },
+      {
+        "sku": "SHO-F1912A85",
+        "name": "Norvik Sandals Black 38",
+        "quantity": 1,
+        "unitPriceCents": 12299
+      },
+      {
+        "sku": "BOO-B66BDA86",
+        "name": "Lumeo Notebook Navy Paperback",
+        "quantity": 3,
+        "unitPriceCents": 999
+      }
+    ],
+    "totalCents": 25493,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0129",
+    "createdAt": "2026-12-09T08:28:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-58079A56",
+        "name": "Tessaro Sandals Black 42",
+        "quantity": 2,
+        "unitPriceCents": 7899
+      },
+      {
+        "sku": "ELE-0A00163A",
+        "name": "Lumeo Charger Sand Pro",
+        "quantity": 1,
+        "unitPriceCents": 33699
+      }
+    ],
+    "totalCents": 49497,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0130",
+    "createdAt": "2026-12-09T09:40:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-F12D80A9",
+        "name": "Kivra Jacket White M",
+        "quantity": 2,
+        "unitPriceCents": 4699
+      }
+    ],
+    "totalCents": 9398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0131",
+    "createdAt": "2026-12-09T11:35:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-BE99454E",
+        "name": "Lumeo Jacket Red L",
+        "quantity": 1,
+        "unitPriceCents": 10499
+      },
+      {
+        "sku": "HOM-3BB51F74",
+        "name": "Norvik Rug Navy Medium",
+        "quantity": 2,
+        "unitPriceCents": 5999
+      },
+      {
+        "sku": "HOM-01122D04",
+        "name": "Lumeo Rug White Medium",
+        "quantity": 3,
+        "unitPriceCents": 23999
+      }
+    ],
+    "totalCents": 94494,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0132",
+    "createdAt": "2026-12-09T13:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-CF5CA5B9",
+        "name": "Tessaro Webcam Black Pro",
+        "quantity": 1,
+        "unitPriceCents": 11099
+      }
+    ],
+    "totalCents": 11099,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0133",
+    "createdAt": "2026-12-09T14:37:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-066EAD88",
+        "name": "Alder & Co Shirt Red L",
+        "quantity": 2,
+        "unitPriceCents": 3799
+      },
+      {
+        "sku": "HOM-90018598",
+        "name": "Tessaro Rug Red Large",
+        "quantity": 3,
+        "unitPriceCents": 10699
+      },
+      {
+        "sku": "SHO-5A70C014",
+        "name": "Norvik Sandals Black 44",
+        "quantity": 3,
+        "unitPriceCents": 17899
+      }
+    ],
+    "totalCents": 93392,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0134",
+    "createdAt": "2026-12-09T16:14:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "BOO-BE6F206A",
+        "name": "Lumeo Planner Black Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 3699
+      },
+      {
+        "sku": "SHO-30AA48EF",
+        "name": "Kivra Sneakers Navy 44",
+        "quantity": 2,
+        "unitPriceCents": 10399
+      },
+      {
+        "sku": "SHO-589F8D80",
+        "name": "Lumeo Sandals White 38",
+        "quantity": 1,
+        "unitPriceCents": 12199
+      }
+    ],
+    "totalCents": 40395,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0135",
+    "createdAt": "2026-12-09T17:40:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-68DB432B",
+        "name": "Kivra Shirt Navy L",
+        "quantity": 2,
+        "unitPriceCents": 9599
+      },
+      {
+        "sku": "BOO-53B44019",
+        "name": "Lumeo Notebook Black Paperback",
+        "quantity": 3,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "HOM-183276E4",
+        "name": "Tessaro Blanket Red Small",
+        "quantity": 1,
+        "unitPriceCents": 13899
+      }
+    ],
+    "totalCents": 39394,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0136",
+    "createdAt": "2026-12-09T18:33:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "SHO-916D50E5",
+        "name": "Alder & Co Boots Red 38",
+        "quantity": 1,
+        "unitPriceCents": 9499
+      },
+      {
+        "sku": "SHO-19201C0E",
+        "name": "Norvik Loafers Red 42",
+        "quantity": 1,
+        "unitPriceCents": 16899
+      }
+    ],
+    "totalCents": 26398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0137",
+    "createdAt": "2026-12-09T21:09:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-7F467FB0",
+        "name": "Alder & Co Webcam White Basic",
+        "quantity": 2,
+        "unitPriceCents": 45899
+      },
+      {
+        "sku": "BOO-01AD91D3",
+        "name": "Norvik Atlas White Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 4099
+      }
+    ],
+    "totalCents": 104095,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0138",
+    "createdAt": "2026-12-09T22:16:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-066EAD88",
+        "name": "Alder & Co Shirt Red L",
+        "quantity": 3,
+        "unitPriceCents": 3799
+      },
+      {
+        "sku": "HOM-F1321F26",
+        "name": "Alder & Co Cushion Olive Small",
+        "quantity": 1,
+        "unitPriceCents": 17499
+      },
+      {
+        "sku": "BOO-1AFA64BE",
+        "name": "Brindle Atlas Black Paperback",
+        "quantity": 2,
+        "unitPriceCents": 899
+      }
+    ],
+    "totalCents": 30694,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0139",
+    "createdAt": "2026-12-10T00:17:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-90018598",
+        "name": "Tessaro Rug Red Large",
+        "quantity": 1,
+        "unitPriceCents": 10699
+      },
+      {
+        "sku": "SHO-FF03A74A",
+        "name": "Kivra Boots Sand 40",
+        "quantity": 2,
+        "unitPriceCents": 14799
+      },
+      {
+        "sku": "APP-73EECF5A",
+        "name": "Alder & Co T-Shirt Navy L",
+        "quantity": 3,
+        "unitPriceCents": 6699
+      }
+    ],
+    "totalCents": 60394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0140",
+    "createdAt": "2026-12-10T01:16:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "SHO-33BDC590",
+        "name": "Tessaro Sandals Sand 44",
+        "quantity": 1,
+        "unitPriceCents": 10999
+      },
+      {
+        "sku": "BOO-C5F5D0CA",
+        "name": "Tessaro Cookbook Sand Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 2999
+      }
+    ],
+    "totalCents": 13998,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0141",
+    "createdAt": "2026-12-10T03:28:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-B66BDA86",
+        "name": "Lumeo Notebook Navy Paperback",
+        "quantity": 3,
+        "unitPriceCents": 999
+      },
+      {
+        "sku": "SHO-237B816E",
+        "name": "Alder & Co Loafers White 42",
+        "quantity": 3,
+        "unitPriceCents": 13399
+      },
+      {
+        "sku": "HOM-55C5F849",
+        "name": "Brindle Rug Sand Medium",
+        "quantity": 3,
+        "unitPriceCents": 23999
+      }
+    ],
+    "totalCents": 115191,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0142",
+    "createdAt": "2026-12-10T04:25:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-1EB7C699",
+        "name": "Kivra Vase Sand Large",
+        "quantity": 1,
+        "unitPriceCents": 5099
+      },
+      {
+        "sku": "SHO-FF03A74A",
+        "name": "Kivra Boots Sand 40",
+        "quantity": 2,
+        "unitPriceCents": 14799
+      },
+      {
+        "sku": "ELE-AE2FBE21",
+        "name": "Lumeo Keyboard Black Plus",
+        "quantity": 2,
+        "unitPriceCents": 5999
+      }
+    ],
+    "totalCents": 46695,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0143",
+    "createdAt": "2026-12-10T05:28:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "ELE-6E93557B",
+        "name": "Kivra Headphones Black Basic",
+        "quantity": 1,
+        "unitPriceCents": 34399
+      },
+      {
+        "sku": "HOM-183276E4",
+        "name": "Tessaro Blanket Red Small",
+        "quantity": 2,
+        "unitPriceCents": 13899
+      }
+    ],
+    "totalCents": 62197,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0144",
+    "createdAt": "2026-12-10T07:45:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-2AFA3BA5",
+        "name": "Lumeo Charger Navy Pro",
+        "quantity": 3,
+        "unitPriceCents": 23399
+      }
+    ],
+    "totalCents": 70197,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0145",
+    "createdAt": "2026-12-10T09:19:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-B36C8707",
+        "name": "Lumeo Webcam Sand Basic",
+        "quantity": 2,
+        "unitPriceCents": 38199
+      },
+      {
+        "sku": "ELE-7F467FB0",
+        "name": "Alder & Co Webcam White Basic",
+        "quantity": 1,
+        "unitPriceCents": 45899
+      }
+    ],
+    "totalCents": 122297,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0146",
+    "createdAt": "2026-12-10T09:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-0E4DD44E",
+        "name": "Norvik Loafers Black 40",
+        "quantity": 1,
+        "unitPriceCents": 13099
+      },
+      {
+        "sku": "BOO-1FF26C11",
+        "name": "Lumeo Cookbook Olive Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 699
+      }
+    ],
+    "totalCents": 15196,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0147",
+    "createdAt": "2026-12-10T11:06:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-B0C8CA30",
+        "name": "Brindle Boots Sand 44",
+        "quantity": 3,
+        "unitPriceCents": 5399
+      }
+    ],
+    "totalCents": 16197,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0148",
+    "createdAt": "2026-12-10T12:50:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-53B44019",
+        "name": "Lumeo Notebook Black Paperback",
+        "quantity": 2,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "APP-7C5C859C",
+        "name": "Tessaro Jacket White M",
+        "quantity": 2,
+        "unitPriceCents": 10599
+      }
+    ],
+    "totalCents": 25396,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0149",
+    "createdAt": "2026-12-10T15:27:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-D3B4A578",
+        "name": "Lumeo Hoodie Olive M",
+        "quantity": 2,
+        "unitPriceCents": 8299
+      }
+    ],
+    "totalCents": 16598,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0150",
+    "createdAt": "2026-12-10T16:20:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-CB1BE0B8",
+        "name": "Tessaro Charger Sand Pro",
+        "quantity": 1,
+        "unitPriceCents": 45599
+      },
+      {
+        "sku": "APP-4A5B53E4",
+        "name": "Tessaro Hoodie Red S",
+        "quantity": 2,
+        "unitPriceCents": 7899
+      }
+    ],
+    "totalCents": 61397,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0151",
+    "createdAt": "2026-12-10T17:10:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-63D87D82",
+        "name": "Lumeo Shirt Red S",
+        "quantity": 3,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "SHO-F52ABAA3",
+        "name": "Brindle Boots Black 40",
+        "quantity": 2,
+        "unitPriceCents": 16599
+      },
+      {
+        "sku": "ELE-86744421",
+        "name": "Alder & Co Webcam Navy Pro",
+        "quantity": 3,
+        "unitPriceCents": 27199
+      }
+    ],
+    "totalCents": 121092,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0152",
+    "createdAt": "2026-12-10T18:45:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-64599059",
+        "name": "Kivra Speaker Red Pro",
+        "quantity": 3,
+        "unitPriceCents": 51499
+      },
+      {
+        "sku": "ELE-8500D9FB",
+        "name": "Brindle Charger Sand Plus",
+        "quantity": 1,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "HOM-F1E490FA",
+        "name": "Lumeo Rug Navy Small",
+        "quantity": 2,
+        "unitPriceCents": 15399
+      }
+    ],
+    "totalCents": 187394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0153",
+    "createdAt": "2026-12-10T20:11:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-5D87C50D",
+        "name": "Lumeo Atlas Navy Paperback",
+        "quantity": 1,
+        "unitPriceCents": 3699
+      },
+      {
+        "sku": "HOM-FB2A57B8",
+        "name": "Brindle Blanket Black Small",
+        "quantity": 1,
+        "unitPriceCents": 24899
+      }
+    ],
+    "totalCents": 28598,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0154",
+    "createdAt": "2026-12-10T22:30:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-BE304DAF",
+        "name": "Lumeo Hoodie Sand L",
+        "quantity": 3,
+        "unitPriceCents": 10999
+      },
+      {
+        "sku": "SHO-A1057299",
+        "name": "Kivra Sandals White 40",
+        "quantity": 2,
+        "unitPriceCents": 16499
+      },
+      {
+        "sku": "ELE-F1B439EE",
+        "name": "Brindle Charger White Pro",
+        "quantity": 1,
+        "unitPriceCents": 26399
+      }
+    ],
+    "totalCents": 92394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0155",
+    "createdAt": "2026-12-10T23:47:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-437DFA81",
+        "name": "Tessaro Rug Sand Large",
+        "quantity": 2,
+        "unitPriceCents": 11799
+      },
+      {
+        "sku": "SHO-E21E058D",
+        "name": "Tessaro Loafers Black 40",
+        "quantity": 3,
+        "unitPriceCents": 10199
+      }
+    ],
+    "totalCents": 54195,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0156",
+    "createdAt": "2026-12-11T01:59:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-5DD839AE",
+        "name": "Lumeo Planner Olive Paperback",
+        "quantity": 2,
+        "unitPriceCents": 3399
+      }
+    ],
+    "totalCents": 6798,
+    "currency": "EUR",
+    "customerNote": "Please leave the parcel with the neighbour."
+  },
+  {
+    "orderId": "O-0157",
+    "createdAt": "2026-12-11T02:50:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-61626215",
+        "name": "Tessaro Shirt Olive XL",
+        "quantity": 1,
+        "unitPriceCents": 10799
+      },
+      {
+        "sku": "APP-642E48DF",
+        "name": "Alder & Co Hoodie Black L",
+        "quantity": 2,
+        "unitPriceCents": 5899
+      },
+      {
+        "sku": "HOM-E4DBA6B1",
+        "name": "Norvik Rug White Small",
+        "quantity": 3,
+        "unitPriceCents": 7799
+      }
+    ],
+    "totalCents": 45994,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0158",
+    "createdAt": "2026-12-11T04:37:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-B36C8707",
+        "name": "Lumeo Webcam Sand Basic",
+        "quantity": 1,
+        "unitPriceCents": 38199
+      }
+    ],
+    "totalCents": 38199,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0159",
+    "createdAt": "2026-12-11T06:05:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-87CEDE86",
+        "name": "Alder & Co Cushion White Small",
+        "quantity": 2,
+        "unitPriceCents": 10799
+      },
+      {
+        "sku": "SHO-CB357F35",
+        "name": "Tessaro Boots Black 42",
+        "quantity": 1,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 28497,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0160",
+    "createdAt": "2026-12-11T07:32:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-2E6E90A5",
+        "name": "Norvik T-Shirt Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 8399
+      },
+      {
+        "sku": "SHO-C46AEB4C",
+        "name": "Kivra Sneakers Red 38",
+        "quantity": 2,
+        "unitPriceCents": 12999
+      }
+    ],
+    "totalCents": 34397,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0161",
+    "createdAt": "2026-12-11T08:37:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-11C61F84",
+        "name": "Tessaro Hoodie Navy M",
+        "quantity": 2,
+        "unitPriceCents": 3599
+      }
+    ],
+    "totalCents": 7198,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0162",
+    "createdAt": "2026-12-11T10:12:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-C72898CE",
+        "name": "Brindle Vase Black Small",
+        "quantity": 3,
+        "unitPriceCents": 23599
+      }
+    ],
+    "totalCents": 70797,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0163",
+    "createdAt": "2026-12-11T12:12:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-2BF1DCB8",
+        "name": "Alder & Co Blanket Sand Medium",
+        "quantity": 2,
+        "unitPriceCents": 8199
+      },
+      {
+        "sku": "ELE-86744421",
+        "name": "Alder & Co Webcam Navy Pro",
+        "quantity": 2,
+        "unitPriceCents": 27199
+      },
+      {
+        "sku": "APP-736C9F13",
+        "name": "Alder & Co Hoodie Navy L",
+        "quantity": 3,
+        "unitPriceCents": 8499
+      }
+    ],
+    "totalCents": 96293,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0164",
+    "createdAt": "2026-12-11T12:35:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-7B2ED3E2",
+        "name": "Brindle Atlas White Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 899
+      },
+      {
+        "sku": "APP-032859D0",
+        "name": "Tessaro Jacket Olive XL",
+        "quantity": 1,
+        "unitPriceCents": 8999
+      }
+    ],
+    "totalCents": 11696,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0165",
+    "createdAt": "2026-12-11T15:14:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-1FF26C11",
+        "name": "Lumeo Cookbook Olive Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 699
+      },
+      {
+        "sku": "SHO-1AE2326F",
+        "name": "Brindle Boots Black 42",
+        "quantity": 3,
+        "unitPriceCents": 8699
+      },
+      {
+        "sku": "SHO-CB357F35",
+        "name": "Tessaro Boots Black 42",
+        "quantity": 3,
+        "unitPriceCents": 6899
+      }
+    ],
+    "totalCents": 48891,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0166",
+    "createdAt": "2026-12-11T16:52:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-723C09E1",
+        "name": "Brindle Vase Olive Large",
+        "quantity": 1,
+        "unitPriceCents": 2899
+      },
+      {
+        "sku": "HOM-2240BD58",
+        "name": "Kivra Rug Olive Large",
+        "quantity": 1,
+        "unitPriceCents": 9099
+      }
+    ],
+    "totalCents": 11998,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0167",
+    "createdAt": "2026-12-11T17:52:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-2B3BBAF7",
+        "name": "Lumeo Jacket Sand M",
+        "quantity": 2,
+        "unitPriceCents": 2999
+      },
+      {
+        "sku": "APP-0C74FEFE",
+        "name": "Norvik T-Shirt Navy XL",
+        "quantity": 2,
+        "unitPriceCents": 5699
+      },
+      {
+        "sku": "APP-83A75FBB",
+        "name": "Alder & Co Hoodie Olive M",
+        "quantity": 1,
+        "unitPriceCents": 1899
+      }
+    ],
+    "totalCents": 19295,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0168",
+    "createdAt": "2026-12-11T19:10:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-1B93CC51",
+        "name": "Norvik Charger Navy Basic",
+        "quantity": 2,
+        "unitPriceCents": 10599
+      },
+      {
+        "sku": "SHO-F14FA3FF",
+        "name": "Tessaro Sneakers White 40",
+        "quantity": 3,
+        "unitPriceCents": 17999
+      }
+    ],
+    "totalCents": 75195,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0169",
+    "createdAt": "2026-12-11T21:29:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-F4D705A1",
+        "name": "Brindle Hoodie Sand XL",
+        "quantity": 2,
+        "unitPriceCents": 4699
+      },
+      {
+        "sku": "ELE-B343E046",
+        "name": "Lumeo Charger Black Plus",
+        "quantity": 3,
+        "unitPriceCents": 15199
+      },
+      {
+        "sku": "APP-1C0F5092",
+        "name": "Brindle T-Shirt Red M",
+        "quantity": 1,
+        "unitPriceCents": 1999
+      }
+    ],
+    "totalCents": 56994,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0170",
+    "createdAt": "2026-12-11T22:20:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "APP-D8EBF72B",
+        "name": "Tessaro Shirt Black L",
+        "quantity": 1,
+        "unitPriceCents": 8599
+      }
+    ],
+    "totalCents": 8599,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0171",
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-13ADDB2C",
+        "name": "Alder & Co T-Shirt Sand XL",
+        "quantity": 3,
+        "unitPriceCents": 5899
+      }
+    ],
+    "totalCents": 17697,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0172",
+    "createdAt": "2026-12-12T00:57:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-1EB7C699",
+        "name": "Kivra Vase Sand Large",
+        "quantity": 2,
+        "unitPriceCents": 5099
+      },
+      {
+        "sku": "SHO-3735F8EC",
+        "name": "Kivra Sandals Olive 42",
+        "quantity": 2,
+        "unitPriceCents": 17699
+      },
+      {
+        "sku": "APP-4D0BB265",
+        "name": "Lumeo Trousers Olive XL",
+        "quantity": 2,
+        "unitPriceCents": 6499
+      }
+    ],
+    "totalCents": 58594,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0173",
+    "createdAt": "2026-12-12T02:10:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-BE6F206A",
+        "name": "Lumeo Planner Black Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 3699
+      },
+      {
+        "sku": "APP-7F99C23E",
+        "name": "Brindle Jacket White XL",
+        "quantity": 3,
+        "unitPriceCents": 2699
+      },
+      {
+        "sku": "SHO-7DFCA035",
+        "name": "Lumeo Sandals Navy 38",
+        "quantity": 1,
+        "unitPriceCents": 16899
+      }
+    ],
+    "totalCents": 32394,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0174",
+    "createdAt": "2026-12-12T04:16:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-DD4CA597",
+        "name": "Tessaro Rug Sand Small",
+        "quantity": 3,
+        "unitPriceCents": 9399
+      }
+    ],
+    "totalCents": 28197,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0175",
+    "createdAt": "2026-12-12T06:09:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "HOM-E44F2016",
+        "name": "Alder & Co Rug Black Small",
+        "quantity": 2,
+        "unitPriceCents": 7199
+      },
+      {
+        "sku": "HOM-2A13A937",
+        "name": "Norvik Cushion White Small",
+        "quantity": 2,
+        "unitPriceCents": 20799
+      }
+    ],
+    "totalCents": 55996,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0176",
+    "createdAt": "2026-12-12T06:50:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-743CF414",
+        "name": "Brindle Hoodie Red XL",
+        "quantity": 3,
+        "unitPriceCents": 7299
+      },
+      {
+        "sku": "SHO-ADB5F4D6",
+        "name": "Norvik Loafers Sand 42",
+        "quantity": 3,
+        "unitPriceCents": 16299
+      }
+    ],
+    "totalCents": 70794,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0177",
+    "createdAt": "2026-12-12T09:14:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-FB2A57B8",
+        "name": "Brindle Blanket Black Small",
+        "quantity": 1,
+        "unitPriceCents": 24899
+      },
+      {
+        "sku": "SHO-B3E3F8C4",
+        "name": "Alder & Co Loafers Red 44",
+        "quantity": 1,
+        "unitPriceCents": 15499
+      }
+    ],
+    "totalCents": 40398,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0178",
+    "createdAt": "2026-12-12T09:34:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-DC100371",
+        "name": "Tessaro Loafers Sand 44",
+        "quantity": 1,
+        "unitPriceCents": 10599
+      },
+      {
+        "sku": "APP-63D87D82",
+        "name": "Lumeo Shirt Red S",
+        "quantity": 1,
+        "unitPriceCents": 2099
+      },
+      {
+        "sku": "APP-066EAD88",
+        "name": "Alder & Co Shirt Red L",
+        "quantity": 2,
+        "unitPriceCents": 3799
+      }
+    ],
+    "totalCents": 20296,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0179",
+    "createdAt": "2026-12-12T11:15:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-589F8D80",
+        "name": "Lumeo Sandals White 38",
+        "quantity": 3,
+        "unitPriceCents": 12199
+      },
+      {
+        "sku": "ELE-AE2FBE21",
+        "name": "Lumeo Keyboard Black Plus",
+        "quantity": 2,
+        "unitPriceCents": 5999
+      },
+      {
+        "sku": "HOM-9108E7B6",
+        "name": "Lumeo Vase Black Large",
+        "quantity": 1,
+        "unitPriceCents": 2899
+      }
+    ],
+    "totalCents": 51494,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0180",
+    "createdAt": "2026-12-12T12:33:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "BOO-4D70AD5B",
+        "name": "Lumeo Atlas Black Hardcover",
+        "quantity": 3,
+        "unitPriceCents": 1899
+      },
+      {
+        "sku": "ELE-3378BA8D",
+        "name": "Brindle Keyboard Navy Plus",
+        "quantity": 3,
+        "unitPriceCents": 55399
+      },
+      {
+        "sku": "APP-A6F1A2D7",
+        "name": "Alder & Co Hoodie White M",
+        "quantity": 2,
+        "unitPriceCents": 8899
+      }
+    ],
+    "totalCents": 189692,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0181",
+    "createdAt": "2026-12-12T14:21:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-11C61F84",
+        "name": "Tessaro Hoodie Navy M",
+        "quantity": 2,
+        "unitPriceCents": 3599
+      }
+    ],
+    "totalCents": 7198,
+    "currency": "EUR",
+    "customerNote": "Call before delivery."
+  },
+  {
+    "orderId": "O-0182",
+    "createdAt": "2026-12-12T16:42:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-5F82F2AF",
+        "name": "Brindle Keyboard Sand Pro",
+        "quantity": 3,
+        "unitPriceCents": 42799
+      },
+      {
+        "sku": "ELE-0E145D86",
+        "name": "Tessaro Headphones Olive Basic",
+        "quantity": 2,
+        "unitPriceCents": 18999
+      }
+    ],
+    "totalCents": 166395,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0183",
+    "createdAt": "2026-12-12T17:29:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-7224E812",
+        "name": "Kivra Hoodie Olive XL",
+        "quantity": 1,
+        "unitPriceCents": 8699
+      },
+      {
+        "sku": "ELE-A8AF6F9B",
+        "name": "Kivra Keyboard Black Pro",
+        "quantity": 2,
+        "unitPriceCents": 21999
+      },
+      {
+        "sku": "APP-934465D4",
+        "name": "Norvik Jacket White XL",
+        "quantity": 3,
+        "unitPriceCents": 6699
+      }
+    ],
+    "totalCents": 72794,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0184",
+    "createdAt": "2026-12-12T19:20:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "HOM-EFB2C84B",
+        "name": "Tessaro Lamp Sand Large",
+        "quantity": 1,
+        "unitPriceCents": 11799
+      }
+    ],
+    "totalCents": 11799,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0185",
+    "createdAt": "2026-12-12T20:42:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-EE6AB6DD",
+        "name": "Alder & Co Shirt Sand XL",
+        "quantity": 2,
+        "unitPriceCents": 4499
+      }
+    ],
+    "totalCents": 8998,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0186",
+    "createdAt": "2026-12-12T21:40:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-CB1BE0B8",
+        "name": "Tessaro Charger Sand Pro",
+        "quantity": 1,
+        "unitPriceCents": 45599
+      },
+      {
+        "sku": "BOO-D4AA8D8E",
+        "name": "Lumeo Atlas Sand Paperback",
+        "quantity": 2,
+        "unitPriceCents": 4399
+      },
+      {
+        "sku": "APP-C20696D0",
+        "name": "Kivra Jacket Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 6999
+      }
+    ],
+    "totalCents": 61396,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0187",
+    "createdAt": "2026-12-13T00:12:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-AB2BE77F",
+        "name": "Alder & Co Loafers White 44",
+        "quantity": 1,
+        "unitPriceCents": 13599
+      },
+      {
+        "sku": "APP-86F049E8",
+        "name": "Norvik Jacket Sand S",
+        "quantity": 2,
+        "unitPriceCents": 3099
+      }
+    ],
+    "totalCents": 19797,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0188",
+    "createdAt": "2026-12-13T00:48:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-29873DBC",
+        "name": "Norvik Planner Navy Paperback",
+        "quantity": 2,
+        "unitPriceCents": 4799
+      },
+      {
+        "sku": "HOM-1ED660C4",
+        "name": "Norvik Blanket Red Medium",
+        "quantity": 1,
+        "unitPriceCents": 13299
+      }
+    ],
+    "totalCents": 22897,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0189",
+    "createdAt": "2026-12-13T02:29:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "ELE-B7034BB0",
+        "name": "Lumeo Webcam Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 43399
+      },
+      {
+        "sku": "BOO-BE6F206A",
+        "name": "Lumeo Planner Black Hardcover",
+        "quantity": 2,
+        "unitPriceCents": 3699
+      }
+    ],
+    "totalCents": 94196,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0190",
+    "createdAt": "2026-12-13T03:41:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-A6F1A2D7",
+        "name": "Alder & Co Hoodie White M",
+        "quantity": 1,
+        "unitPriceCents": 8899
+      }
+    ],
+    "totalCents": 8899,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0191",
+    "createdAt": "2026-12-13T06:17:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "APP-2E6E90A5",
+        "name": "Norvik T-Shirt Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 8399
+      }
+    ],
+    "totalCents": 8399,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0192",
+    "createdAt": "2026-12-13T07:50:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "BOO-01D1C804",
+        "name": "Norvik Atlas Black Paperback",
+        "quantity": 3,
+        "unitPriceCents": 4599
+      },
+      {
+        "sku": "SHO-8652F0E6",
+        "name": "Norvik Sandals Sand 42",
+        "quantity": 3,
+        "unitPriceCents": 6899
+      },
+      {
+        "sku": "ELE-3663DE1A",
+        "name": "Brindle Charger Red Basic",
+        "quantity": 2,
+        "unitPriceCents": 30699
+      }
+    ],
+    "totalCents": 95892,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0193",
+    "createdAt": "2026-12-13T09:08:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-83C59F95",
+        "name": "Norvik Shirt Navy XL",
+        "quantity": 2,
+        "unitPriceCents": 6699
+      },
+      {
+        "sku": "APP-934465D4",
+        "name": "Norvik Jacket White XL",
+        "quantity": 2,
+        "unitPriceCents": 6699
+      }
+    ],
+    "totalCents": 26796,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0194",
+    "createdAt": "2026-12-13T10:34:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "SHO-7DFCA035",
+        "name": "Lumeo Sandals Navy 38",
+        "quantity": 2,
+        "unitPriceCents": 16899
+      }
+    ],
+    "totalCents": 33798,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0195",
+    "createdAt": "2026-12-13T11:19:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "HOM-4505B55B",
+        "name": "Kivra Cushion Navy Large",
+        "quantity": 3,
+        "unitPriceCents": 19299
+      },
+      {
+        "sku": "ELE-2AFA3BA5",
+        "name": "Lumeo Charger Navy Pro",
+        "quantity": 3,
+        "unitPriceCents": 23399
+      },
+      {
+        "sku": "HOM-90DD4870",
+        "name": "Lumeo Cushion White Medium",
+        "quantity": 2,
+        "unitPriceCents": 21499
+      }
+    ],
+    "totalCents": 171092,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0196",
+    "createdAt": "2026-12-13T12:30:00.000Z",
+    "status": "refunded",
+    "lines": [
+      {
+        "sku": "SHO-B0C8CA30",
+        "name": "Brindle Boots Sand 44",
+        "quantity": 2,
+        "unitPriceCents": 5399
+      },
+      {
+        "sku": "SHO-589F8D80",
+        "name": "Lumeo Sandals White 38",
+        "quantity": 2,
+        "unitPriceCents": 12199
+      },
+      {
+        "sku": "APP-EF6F9745",
+        "name": "Brindle Shirt Navy XL",
+        "quantity": 3,
+        "unitPriceCents": 10399
+      }
+    ],
+    "totalCents": 66393,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0197",
+    "createdAt": "2026-12-13T14:06:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-0FEB3001",
+        "name": "Tessaro Hoodie Black L",
+        "quantity": 3,
+        "unitPriceCents": 2899
+      },
+      {
+        "sku": "SHO-F14FA3FF",
+        "name": "Tessaro Sneakers White 40",
+        "quantity": 3,
+        "unitPriceCents": 17999
+      }
+    ],
+    "totalCents": 62694,
+    "currency": "EUR",
+    "customerNote": "This is a gift, no invoice in the box please."
+  },
+  {
+    "orderId": "O-0198",
+    "createdAt": "2026-12-13T15:35:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "SHO-67F315C8",
+        "name": "Alder & Co Boots Sand 42",
+        "quantity": 2,
+        "unitPriceCents": 14099
+      },
+      {
+        "sku": "BOO-62042057",
+        "name": "Norvik Cookbook White Hardcover",
+        "quantity": 1,
+        "unitPriceCents": 3699
+      },
+      {
+        "sku": "SHO-ED844514",
+        "name": "Norvik Boots Navy 40",
+        "quantity": 2,
+        "unitPriceCents": 17999
+      }
+    ],
+    "totalCents": 67895,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  },
+  {
+    "orderId": "O-0199",
+    "createdAt": "2026-12-13T17:54:00.000Z",
+    "status": "pending",
+    "lines": [
+      {
+        "sku": "ELE-64599059",
+        "name": "Kivra Speaker Red Pro",
+        "quantity": 3,
+        "unitPriceCents": 51499
+      },
+      {
+        "sku": "APP-EE6AB6DD",
+        "name": "Alder & Co Shirt Sand XL",
+        "quantity": 1,
+        "unitPriceCents": 4499
+      }
+    ],
+    "totalCents": 158996,
+    "currency": "EUR",
+    "customerNote": null
+  },
+  {
+    "orderId": "O-0200",
+    "createdAt": "2026-12-13T19:39:00.000Z",
+    "status": "paid",
+    "lines": [
+      {
+        "sku": "APP-F1711993",
+        "name": "Tessaro Jacket Navy XL",
+        "quantity": 3,
+        "unitPriceCents": 11799
+      }
+    ],
+    "totalCents": 35397,
+    "currency": "EUR",
+    "customerNote": "I need this before Friday."
+  }
+]
